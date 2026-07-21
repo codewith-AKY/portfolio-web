@@ -1,7 +1,6 @@
  
 import React from "react"
 import { motion } from 'framer-motion'
-import profileA from "../assets/profileA.jpg";
 import { aboutInfo } from '../assets/assets'
 
 const About=()=>{
@@ -35,7 +34,7 @@ const About=()=>{
                      transition={{duration:0.6, ease:'easeOut'}}
                      viewport={{once:false,amount:0.2}}
                      className="w-full object-cover min-h-[280px] max-h[20px]"
-                     src={profileA} alt="Profile"
+                     src="/profileA.jpg" alt="Profile"
                     
                     />
                     </div>
@@ -76,4 +75,3 @@ const About=()=>{
 }
 
 export default About;
-
