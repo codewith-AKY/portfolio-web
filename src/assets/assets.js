@@ -5,8 +5,8 @@ import projectImg1 from '../assets/project1.avif';
 import projectImg2 from '../assets/project2.avif';
 import projectImg3 from '../assets/project3.avif';
 import projectImg4 from '../assets/project4.avif';
-import projectImg5 from '../assets/project5.avif';
-import projectImg6 from '../assets/project6.avif';
+import projectImg5 from '../assets/project5.png';
+import projectImg6 from '../assets/project6.png';
 
 
 export const assets = {
@@ -117,28 +117,28 @@ export const projects = [
     title: "Portfolio Website",
     description: "A personal portfolio to showcase projects, skills, and blogs with dark/light mode support.",
     image: projectImg4,
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Markdown"],
+    tech: ["React+vite", "Tailwind CSS", "Framer Motion", "Markdown"],
     icons: [FaReact, FaCloud],
-    demo: "#",
-    code: "#",
+    demo: "https://anildev-web.onrender.com/",
+    code: "https://github.com/codewith-AKY/portfolio-web",
   },
   {
-    title: "Chat App",
-    description: "A real-time chat application with group messaging, emojis, and file sharing.",
+    title: "WeatherApp",
+    description: "Weather app use to see weather of certain area",
     image: projectImg5,
-    tech: ["Socket.IO", "React", "Node.js", "MongoDB"],
+    tech: ["Html", "Css", "JavaScript", ],
     icons: [FaReact, FaNodeJs, FaDatabase ],
-    demo: "#",
-    code: "#",
+    demo: "https://weather-app-8zod.onrender.com/",
+    code: "https://github.com/codewith-AKY/Weather-App",
   },
   {
-    title: "AI Image Generator",
-    description: "Generate images using AI prompts powered by OpenAI's DALL·E model and Cloudinary.",
+    title: "Todo App",
+    description: "Todo app made for makes our daily life easy.",
     image: projectImg6,
-    tech: ["React", "OpenAI API", "Cloudinary", "Tailwind CSS"],
+    tech: ["Html", "Css", "JavaScript", ],
     icons: [FaRobot, FaReact, FaCloud],
-    demo: "#",
-    code: "#",
+    demo: "https://to-do-list-eight-liart-29.vercel.app/",
+    code: "https://github.com/codewith-AKY/To-do-list",
   }
 ];
 
