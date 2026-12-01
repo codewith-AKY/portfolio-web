@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anildev-web.onrender.com/sitemap.xml
